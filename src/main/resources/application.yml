@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: winky-image-search-mcp
+  profiles:
+    active: stdio
+server:
+  port: 8127
